@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — Alpaca Coffee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg" id="navbar">
+  <div class="container">
+
+    <!-- Logo -->
+<a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+  <img src="img/Alpaca_logo_3x.png" alt="Alpaca Coffee" height="40">
+  ALPACA COFFEE
+</a>
+    <!-- Botón hamburguesa (solo aparece en mobile) -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links de navegación -->
+    <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+      <ul class="navbar-nav">
+  <li class="nav-item">
+    <a class="nav-link" href="index.html#beneficios">Beneficios</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="tienda.html">Productos</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="quienes-somos.html">Quiénes somos</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="contacto.html">Contacto</a>
+  </li>
+</ul>
+    </div>
+
+  </div>
+</nav>
+
+  <div style="background-color: var(--acento); padding: 8rem 0 3rem; text-align: center;">
+    <h1 style="color: var(--blanco); font-size: 3rem; font-weight: 900;">Contacto</h1>
+    <p style="color: var(--blanco); opacity: 0.85;">Estamos para ayudarte</p>
+  </div>
+
+  <section style="padding: 5rem 0;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-6">
+
+          <h2 style="font-size: 2rem; font-weight: 900; margin-bottom: 2rem;">Escribinos</h2>
+
+          <div class="mb-3">
+            <label style="font-weight: 500; margin-bottom: 0.5rem; display: block;">Nombre</label>
+            <input type="text" placeholder="Tu nombre" 
+                   style="width: 100%; padding: 0.75rem 1rem; border: 1.5px solid #ddd; border-radius: 8px; font-family: 'Poppins', sans-serif;">
+          </div>
+
+          <div class="mb-3">
+            <label style="font-weight: 500; margin-bottom: 0.5rem; display: block;">Email</label>
+            <input type="email" placeholder="tu@email.com"
+                   style="width: 100%; padding: 0.75rem 1rem; border: 1.5px solid #ddd; border-radius: 8px; font-family: 'Poppins', sans-serif;">
+          </div>
+
+          <div class="mb-3">
+            <label style="font-weight: 500; margin-bottom: 0.5rem; display: block;">Mensaje</label>
+            <textarea placeholder="Tu mensaje..." rows="5"
+                      style="width: 100%; padding: 0.75rem 1rem; border: 1.5px solid #ddd; border-radius: 8px; font-family: 'Poppins', sans-serif;"></textarea>
+          </div>
+
+<button onclick="enviarMensaje()" class="btn-principal" style="width: 100%; border: none; cursor: pointer;">
+  Enviar mensaje
+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<div id="modalContacto" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:9999; justify-content:center; align-items:center;">
+    <div style="background:var(--blanco); padding:3rem; border-radius:12px; text-align:center;">
+      <p style="font-size:3rem;">🦙</p>
+      <h3 style="font-weight:900; color:var(--negro);">¡Mensaje enviado!</h3>
+      <p style="color:var(--negro);">Nos ponemos en contacto a la brevedad.</p>
+    </div>
+  </div>
+
+  <script>
+    function enviarMensaje() {
+      var modal = document.getElementById('modalContacto');
+      modal.style.display = 'flex';
+      setTimeout(function() {
+        modal.style.display = 'none';
+      }, 3000);
+    }
+  </script>
+
+</body>
+</html>
